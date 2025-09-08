@@ -2,43 +2,70 @@
 Retail data analysis project using SQL, Python, and Tableau to optimize profitability, inventory turnover, and seasonal planning.
 
 
-# Task 8 - Sales Dashboard (PDF Output)
+Hi there 👋, I'm [BHUMIKA]
 
-## Objective
-The goal of this task was to create a basic sales dashboard using the given **Superstore** dataset. 
-Instead of an interactive Tableau dashboard, a static PDF output with visualizations was generated.
+💡 Data Enthusiast | SQL | Python | Tableau | Business Analytics
 
-## Dataset
-- **File:** Superstore.xlsx
-- **Key Columns Used:** Order Date, Region, Category, Sales, Profit
+I’m passionate about turning raw data into meaningful insights that drive smarter business decisions. With hands-on experience in data analysis, visualization, and reporting, I specialize in solving real-world problems through data-driven strategies.
 
-## Steps Performed
-1. **Data Cleaning**
-   - Removed '$' signs from Sales and Profit columns.
-   - Converted data to numeric format.
-   - Extracted `Month-Year` from `Order Date`.
+Project Overview
 
-2. **Data Aggregation**
-   - **Sales Over Time:** Monthly total sales.
-   - **Sales by Region:** Summed sales per region.
-   - **Sales by Category:** Summed sales per category.
+This project analyzes transactional retail data to uncover profit-draining categories, optimize inventory turnover, and identify seasonal product behavior. By integrating SQL, Python (Pandas, Matplotlib), and Tableau, the project delivers actionable insights that help improve retail decision-making and profitability.
 
-3. **Visualization**
-   - **Line Chart:** Sales trend over months.
-   - **Bar Chart:** Sales by region.
-   - **Donut Chart:** Sales by category.
 
-4. **PDF Export**
-   - All charts compiled into a single PDF file: `TASK_8_Sales_Analysis.pdf`.
+🔧 Skills & Tools
 
-## Insights
-1. **West region** had the highest overall sales.
-2. **Technology** category contributed the largest share of sales.
-3. Sales show **seasonal fluctuations**, with peaks in certain months.
+Languages & Tools: SQL, Python (Pandas, NumPy, Matplotlib, Seaborn), Tableau, Excel
 
-## Files Included
-- `TASK_8_Sales_Analysis.pdf` → PDF with charts.
-- `README.md` → This documentation.
+Core Skills: Data Cleaning, Data Visualization, Business Intelligence, Profitability Analysis, Inventory Optimization
 
----
-**Author:** Data Analyst Intern
+Other Interests: Machine Learning basics, Dashboarding, Data Storytelling
+
+Project Structure
+Retail-Business-Analysis/
+│
+├── data/                  # Sample dataset(s)
+│   └── sales_data.db
+│
+├── sql/                   # SQL queries
+│   └── analysis_queries.sql
+│
+├── python/                # Python analysis scripts
+│   └── analysis_notebook.ipynb
+│   └── visualizations.py
+│
+├── dashboard/             # Tableau dashboard (PDF export)
+│   └── tableau_dashboard.pdf
+│
+├── report/                # Final project report
+│   └── final_report.pdf
+│
+├── insights/              # Additional outputs (charts, Excel, etc.)
+│   └── sql_query_outputs.xlsx
+│   └── sql_query_outputs.pdf
+│
+└── README.md              # Project documentation
+
+
+📌 Featured Project
+
+🚀 Retail Business Performance & Profitability Analysis
+
+🔗 View Repository
+
+Analyzed retail sales data to uncover profit-draining categories
+
+Optimized inventory turnover and identified seasonal trends
+
+Tools used: SQL, Python, Tableau
+
+Deliverables: SQL queries, Python scripts, Tableau dashboard, and final report (PDF)
+
+🌐 Connect With Me
+
+📧 Email: [dhotebhumika3@gmail.com]
+
+💼 LinkedIn:(https://www.linkedin.com/in/bhumikadhote3
+
+
+
